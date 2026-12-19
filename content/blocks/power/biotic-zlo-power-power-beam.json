@@ -11,7 +11,6 @@ category: power
 
 requirements: [
 	biotic-zlo-item-aluminum/3
-	biotic-zlo-item-infested-tissue/2
 ]
 
 research: {
@@ -23,5 +22,4 @@ research: {
 
 researchCost: [
     biotic-zlo-item-aluminum/100
-	biotic-zlo-item-infested-tissue/50
 ]

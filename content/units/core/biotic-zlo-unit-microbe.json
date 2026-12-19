@@ -8,11 +8,11 @@ shadowElevation: 0.4
 mechFrontSway: 0
 mechSideSway: 0
 mechStride: 0
-drag: 0.1
+drag: 0.03
 outlineColor: 1b1c26
-speed: 2
+speed: 3
 rotateSpeed: 4
-accel: 0.1
+accel: 0.15
 groundLayer: 80
 health: 420
 armor: 2

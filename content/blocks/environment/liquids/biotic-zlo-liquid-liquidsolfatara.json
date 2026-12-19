@@ -1,0 +1,11 @@
+type: Floor
+speedMultiplier: 0.8
+variants: 0
+isLiquid: true
+liquidDrop: biotic-zlo-liquid-acid
+cacheLayer: water
+supportsOverlay: false
+liquidMultiplier: 1.4
+drownTime: 140
+status: corroded
+statusDuration: 120

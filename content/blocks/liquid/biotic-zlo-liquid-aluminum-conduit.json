@@ -3,7 +3,6 @@ category: liquid
 
 requirements: [
   biotic-zlo-item-aluminum/2
-  biotic-zlo-item-infested-tissue/2
 ]
 
 health: 60
@@ -15,7 +14,6 @@ junctionReplacement: biotic-zlo-liquid-fluid-junction
 
 researchCost: [
   biotic-zlo-item-aluminum/75
-   biotic-zlo-item-infested-tissue/50
 ]
 
 research: {

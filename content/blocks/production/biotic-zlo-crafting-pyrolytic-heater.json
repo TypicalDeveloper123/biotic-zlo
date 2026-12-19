@@ -20,12 +20,10 @@ category: crafting
 
 requirements: [
 	biotic-zlo-item-aluminum/12
-	biotic-zlo-item-infested-tissue/3
 ]
 
 researchCost: [
     biotic-zlo-item-aluminum/480
-	biotic-zlo-item-infested-tissue/120
 ]
 
 research: {
@@ -43,14 +41,24 @@ drawer: {
 	type: DrawMulti
 	drawers: [
 		{
+    		type: DrawRegion
+    		suffix: -bottom
+		}
+		{
+    		type: DrawGlowRegion
+            alpha: 0.8
+            glowScale: 10
+            color: 514b52
+		}
+		{
 		type: DrawDefault
 		}
 		{
-    	type: DrawParticles
-		particles: 35
-		color: 332a1a
-		particleInterp: pow2Out
-		reverse: true
+    		type: DrawParticles
+			particles: 35
+			color: 332c33
+			particleInterp: pow2Out
+			reverse: true
 		}
 	]
 }

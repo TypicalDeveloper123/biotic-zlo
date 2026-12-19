@@ -187,22 +187,31 @@ contentOrder:[
     // environmental blocks
         // liquid tiles
             biotic-zlo-liquid-liquidblood
+            biotic-zlo-liquid-liquidsolfatara
 
         // tiles
+            biotic-zlo-tile-BASALT
+            biotic-zlo-tile-SOLFATARA-STAINED-BASALT
+            biotic-zlo-tile-DENSE-SCORIA
             biotic-zlo-tile-SCORIA
+            biotic-zlo-tile-FERRIFEROUS-BASALT
             biotic-zlo-tile-LODESTONE 
-            biotic-zlo-tile-DENSE-LODESTONE
+                biotic-zlo-tile-DENSE-LODESTONE
             biotic-zlo-tile-CLAY
             biotic-zlo-tile-BONE
             biotic-zlo-tile-COAGULATED-BLOOD
-            biotic-zlo-tile-FLESH
+                biotic-zlo-tile-FLESH
 
         // walls
+            biotic-zlo-wall-BASALT
+            biotic-zlo-wall-SOLFATARA-STAINED-BASALT
+            biotic-zlo-wall-DENSE-SCORIA
             biotic-zlo-wall-SCORIA
+            biotic-zlo-wall-FERRIFEROUS-BASALT
             biotic-zlo-wall-LODESTONE
             biotic-zlo-wall-DENSE-BONE
             biotic-zlo-wall-COAGULATED-BLOOD
-            biotic-zlo-wall-DENSE-FLESH
+                biotic-zlo-wall-DENSE-FLESH
 
         // ores
             biotic-zlo-ore-aluminum

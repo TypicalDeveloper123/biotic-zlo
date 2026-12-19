@@ -7,7 +7,6 @@ solid: false
 
 requirements: [
   biotic-zlo-item-aluminum/3
-  biotic-zlo-item-infested-tissue/3
 ]
 
 category: liquid
@@ -15,7 +14,6 @@ squareSprite: true
 
 researchCost: [
   biotic-zlo-item-aluminum/125
-  biotic-zlo-item-infested-tissue/100
 ] 
 
 research: {

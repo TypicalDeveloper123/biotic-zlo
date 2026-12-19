@@ -19,7 +19,6 @@ category: power
 
 requirements: [
 	biotic-zlo-item-aluminum/8
-	biotic-zlo-item-infested-tissue/3
 ]
 
 research: {
@@ -31,7 +30,6 @@ research: {
 
 researchCost: [
     biotic-zlo-item-aluminum/200
-	biotic-zlo-item-infested-tissue/50
 ]
 
 
@@ -45,7 +43,7 @@ drawer: {
     		type: DrawGlowRegion
             alpha: 1
             glowScale: 5
-            color: slagOrange
+            color: ffcd66
 		}
 	]
 }

@@ -6,12 +6,10 @@ squareSprite: true
 
 requirements: [
   biotic-zlo-item-aluminum/3
-  biotic-zlo-item-infested-tissue/3
 ]
 
 researchCost: [
   biotic-zlo-item-aluminum/75
-  biotic-zlo-item-infested-tissue/50
 ]
 
 research: {
